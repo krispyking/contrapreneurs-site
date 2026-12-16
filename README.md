@@ -12,10 +12,11 @@ _Brand:_ "Build for Something Bigger Than You." · Mission-led social enterprise
 | `content.html` | `/content` | Content Hub (pillars; first essays publish at launch) |
 | `about.html` | `/about` | Why Contrapreneurs exists, founder, values, honest B Corp status |
 | `start-here.html` | `/start-here` | Start Here hub: MTP Test, founding essay (at launch), workbook |
-| `start.html` | `/start` | Interactive 5-step MTP wizard with Purpose Statement summary + optional helped self-report (mailto draft, no backend) |
+| `start.html` | `/start` | Interactive 5-step MTP wizard with Purpose Statement summary + optional helped self-report (mailto draft, no backend; answers saved locally in the browser) |
 | `workbook.html` | `/workbook.html` | Printable source for the MTP Workbook PDF (noindex) |
 | `support.html` | `/support` | Optional one-time support page (donation link pending; email fallback) |
 | `pledge.html` | `/pledge` | **Hidden draft** Contrapreneur Pledge page; noindex and unlinked until 1,000 combined followers |
+| `faq.html` | `/faq` | Visible FAQ + FAQPage structured data for answer engines |
 | `404.html` | — | Not-found page |
 
 `_redirects` intentionally contains no rewrite rules: Cloudflare Pages already serves `mtp.html` at `/mtp` automatically (pretty URLs), and explicit `.html` rewrites looped with that behaviour. All internal links use relative `*.html` paths, so the site also works on any other static host.

@@ -1,6 +1,6 @@
 # Contrapreneurs
 
-Contrapreneurs is a free guide for purpose searchers before the venture. It helps people find their Massive Transformative Purpose (MTP) and channel it into work that serves people and planet. The MTP Test is five questions; it runs in your browser, requires no account, and has no paywall. Contrapreneurs is a mission-led social enterprise, building toward B Corp certification — not yet certified.
+Contrapreneurs is a free guide for purpose searchers before the venture. It helps people find their Massive Transformative Purpose (MTP) and channel it into work that serves people and planet. The MTP Test is five questions; it runs in your browser, saves answers locally, requires no account, and has no paywall. Contrapreneurs is a mission-led social enterprise, building toward B Corp certification — not yet certified.
 
 ## Canonical description
 

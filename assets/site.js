@@ -16,7 +16,7 @@
   }
   // Footer year
   document.querySelectorAll('[data-year]').forEach(function(el){el.textContent=String(new Date().getFullYear());});
-  // MTP intake form: builds a mailto draft (no backend, no stored data)
+  // MTP intake form: builds a mailto draft (no backend; answers may be saved locally)
   var form=document.getElementById('mtp-form');
   if(form){
     form.addEventListener('submit',function(e){
@@ -119,6 +119,42 @@
         }else if(copyStatus){copyStatus.textContent='Copy not supported — select the text instead.';}
       });
     }
+    // Local-only persistence: save the five answers, purpose statement, helped note and launch-list preference.
+    var STORAGE_KEY='contrapreneurs.mtp.v1';
+    var clearBtn=wizard.querySelector('[data-clear-saved]');
+    function saveAnswers(){
+      try{
+        var data={};
+        for(var i=1;i<=5;i++){var el=form.querySelector('[name="q'+i+'"]');data['q'+i]=el?el.value:'';}
+        var st=form.querySelector('[name="statement"]');data.statement=st?st.value:'';
+        var hp=form.querySelector('[name="helped"]');data.helped=hp?hp.value:'';
+        var nl=form.querySelector('[name="newsletter"]');data.newsletter=nl?nl.checked:true;
+        window.localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
+      }catch(e){}
+    }
+    function restoreAnswers(){
+      try{
+        var raw=window.localStorage.getItem(STORAGE_KEY);
+        if(!raw)return;
+        var data=JSON.parse(raw);
+        for(var i=1;i<=5;i++){var el=form.querySelector('[name="q'+i+'"]');if(el&&typeof data['q'+i]==='string'){el.value=data['q'+i];}}
+        if(statementInput&&typeof data.statement==='string'&&data.statement){statementInput.value=data.statement;statementInput.dataset.touched='1';}
+        var hp=form.querySelector('[name="helped"]');if(hp&&typeof data.helped==='string'){hp.value=data.helped;}
+        var nl=form.querySelector('[name="newsletter"]');if(nl&&typeof data.newsletter==='boolean'){nl.checked=data.newsletter;}
+      }catch(e){}
+    }
+    form.addEventListener('input',saveAnswers);
+    form.addEventListener('change',saveAnswers);
+    if(clearBtn){
+      clearBtn.addEventListener('click',function(){
+        try{window.localStorage.removeItem(STORAGE_KEY);}catch(e){}
+        form.reset();
+        if(statementInput){statementInput.dataset.touched='';}
+        var msg=document.getElementById('form-status');if(msg){msg.hidden=true;}
+        show(0,false);
+      });
+    }
+    restoreAnswers();
     show(0,false);
   }
 })();
