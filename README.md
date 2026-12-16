@@ -29,6 +29,8 @@ _Brand:_ "Build for Something Bigger Than You." · Mission-led social enterprise
 - `logo-reversed.svg`, `logo-1color-black.svg`, `logo-1color-white.svg`, `logo-horizontal.svg`
 - `favicon-16.png`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`, `og-image.png`
 - `styles.css`, `site.js` — shared styling and progressive enhancement (mobile nav, wizard, mailto form)
+- `faq.html` — visible FAQ + FAQPage structured data; `llms.txt` — canonical brand paragraph and links for answer engines
+- `assets/fonts/` — self-hosted Inter (SIL OFL 1.1)
 - `mtp-workbook.pdf` — free printable MTP Workbook (regenerate from `workbook.html` with browser print-to-PDF)
 
 Colours: charcoal `#1F2937`, off-white `#F9FAFB`, growth green `#16A34A`, muted text `#374151`/`#4B5563`.
