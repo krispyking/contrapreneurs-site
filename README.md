@@ -49,21 +49,24 @@ Option C — CLI (after `wrangler login` or setting `CLOUDFLARE_API_TOKEN`):
 wrangler pages deploy . --project-name contrapreneurs-site
 ```
 
+The 2026-12-16 live project was deployed via `wrangler pages deploy`; unless the Pages project is Git-connected, a push to `main` does not redeploy. The initial deploy used the CLI path.
+
 GitHub Pages also works from `main` (repo is public) at `https://krispyking.github.io/contrapreneurs-site/` if an interim URL is wanted — but Cloudflare Pages is the chosen host.
 
 ## Content policy
 
 - **Nothing is published until Chris signs off the specific piece.** `content.html` intentionally shows pillars and a launch-list CTA, not draft essays.
 - **B Corp wording is deliberately future-tense** ("building toward B Corp certification — not yet certified; filing gated at 1,000 followers"). Wording approved by Chris 2026-12-16 (**CPC-12790** done). Do not restore "we are a B Corp" until filing/certification is real.
-- **O4 decided 2026-12-16: voluntary support (Option A)** — free core + optional one-time donations via a Stripe Payment Link (primary) or PayPal Donate (fallback); no monthly fee, no paywall, no paid tiers, no ads, no Patreon tier structure. The support mechanism and `/support` page are tracked in **CPC-12821** and are not yet in this repo. Add support messaging only when the donation link exists and Chris signs off.
+- **Vocabulary:** public copy uses the locked brand vocabulary and avoids the banned list (ROI, passive income, hustle, 10X, growth-hacking, exit strategy, get-rich), including in negations. The 2026-12-16 site pass removed the last instances from the hero, About and Content Hub copy.
+- **O4 decided 2026-12-16: voluntary support (Option A)** — free core + optional one-time donations via a Stripe Payment Link (primary) or PayPal Donate (fallback); no monthly fee, no paywall, no paid tiers, no ads, no Patreon tier structure. A `/support` page exists with an email fallback; the direct Stripe/PayPal link is tracked in **CPC-12821**. Replace the CTA once the link exists; do not invent a payment link.
 - **Audience:** inclusion statement "anyone, at any age or stage"; primary launch audience approved 2026-12-16 = "purpose searchers before the venture" (25–45, pre-commitment) — **CPC-12793**. The current site copy is deliberately broad; tighten once launch content is approved.
 
 ## Known placeholders / next steps
 
 - Email capture uses a `mailto:` draft (no ESP chosen). Replace with a proper form action when the ESP is picked — see **CPC-12794** / **CPC-12824**.
 - `/support` still uses an email fallback; replace the CTA with the Stripe Payment Link (primary) or PayPal Donate (fallback) once one exists — **CPC-12821**.
-- `og:image` is a relative path; set an absolute URL once the live domain is known.
-- Add analytics only if a privacy-respecting, no-tracker option is approved.
+- SEO is set for the `pages.dev` origin: absolute Open Graph/Twitter image URLs, per-page canonical URLs, `sitemap.xml`, `robots.txt`, and JSON-LD Organization/WebSite on the home page. Update the origin if a custom domain is added.
+- Cloudflare Web Analytics (cookieless) is the approved analytics; enable it on the Pages project — **CPC-12824**.
 - Launch date **Tue 5 Jan 2027** and nine go/no-go gates confirmed 2026-12-16 (**CPC-12795**); any red gate moves launch to Tue 12 Jan 2027.
 
 ## Local preview

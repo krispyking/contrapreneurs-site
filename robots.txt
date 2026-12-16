@@ -1,0 +1,5 @@
+# Contrapreneurs — free Massive Transformative Purpose discovery guide
+User-agent: *
+Allow: /
+
+Sitemap: https://contrapreneurs-site.pages.dev/sitemap.xml
