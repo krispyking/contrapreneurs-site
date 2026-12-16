@@ -14,7 +14,7 @@ _Brand:_ "Build for Something Bigger Than You." · Mission-led social enterprise
 | `start.html` | `/start` | Intake + launch-list form (mailto draft, no backend) |
 | `404.html` | — | Not-found page |
 
-`_redirects` gives clean URLs on Cloudflare Pages (`/mtp` → `/mtp.html`, etc.). On any static host the `.html` URLs also work because all links are relative `*.html` links.
+`_redirects` intentionally contains no rewrite rules: Cloudflare Pages already serves `mtp.html` at `/mtp` automatically (pretty URLs), and explicit `.html` rewrites looped with that behaviour. All internal links use relative `*.html` paths, so the site also works on any other static host.
 
 ## Assets
 
