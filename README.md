@@ -11,8 +11,11 @@ _Brand:_ "Build for Something Bigger Than You." · Mission-led social enterprise
 | `mtp.html` | `/mtp` | The MTP framework + five questions |
 | `content.html` | `/content` | Content Hub (pillars; first essays publish at launch) |
 | `about.html` | `/about` | Why Contrapreneurs exists, founder, values, honest B Corp status |
-| `start.html` | `/start` | Intake + launch-list form + optional helped self-report (mailto draft, no backend) |
+| `start-here.html` | `/start-here` | Start Here hub: MTP Test, founding essay (at launch), workbook |
+| `start.html` | `/start` | Interactive 5-step MTP wizard with Purpose Statement summary + optional helped self-report (mailto draft, no backend) |
+| `workbook.html` | `/workbook.html` | Printable source for the MTP Workbook PDF (noindex) |
 | `support.html` | `/support` | Optional one-time support page (donation link pending; email fallback) |
+| `pledge.html` | `/pledge` | **Hidden draft** Contrapreneur Pledge page; noindex and unlinked until 1,000 combined followers |
 | `404.html` | — | Not-found page |
 
 `_redirects` intentionally contains no rewrite rules: Cloudflare Pages already serves `mtp.html` at `/mtp` automatically (pretty URLs), and explicit `.html` rewrites looped with that behaviour. All internal links use relative `*.html` paths, so the site also works on any other static host.
@@ -25,7 +28,8 @@ _Brand:_ "Build for Something Bigger Than You." · Mission-led social enterprise
 - `logo-icon.svg` / `favicon.svg` — Concept 3, C+ monogram (locked 2026-09-15)
 - `logo-reversed.svg`, `logo-1color-black.svg`, `logo-1color-white.svg`, `logo-horizontal.svg`
 - `favicon-16.png`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`, `og-image.png`
-- `styles.css`, `site.js` — shared styling and progressive enhancement (mobile nav, mailto form)
+- `styles.css`, `site.js` — shared styling and progressive enhancement (mobile nav, wizard, mailto form)
+- `mtp-workbook.pdf` — free printable MTP Workbook (regenerate from `workbook.html` with browser print-to-PDF)
 
 Colours: charcoal `#1F2937`, off-white `#F9FAFB`, growth green `#16A34A`, muted text `#374151`/`#4B5563`.
 Font: Inter (Google Fonts). No analytics, no pixels, no trackers.

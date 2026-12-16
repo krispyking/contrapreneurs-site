@@ -27,6 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -40,7 +41,7 @@
       <a href="mtp.html">MTP Framework</a>
       <a href="content.html">Content Hub</a>
       <a href="about.html">About</a>
-      <a class="nav-cta" href="start.html" aria-current="page">Start Here</a>
+      <a class="nav-cta" href="start-here.html">Start Here</a>
     </nav>
   </div>
 </header>
@@ -50,7 +51,7 @@
   <div class="container">
     <span class="eyebrow">Start Here</span>
     <h1>Start your MTP discovery</h1>
-    <p class="lede">Work through the five questions below. There&rsquo;s no account and no paywall. When you&rsquo;re ready, send us your answers — we read every one.</p>
+    <p class="lede">Five questions, one at a time. There&rsquo;s no account and no paywall. At the end you&rsquo;ll get a first-draft Purpose Statement you can keep, copy or email to us.</p>
   </div>
 </section>
 
@@ -58,45 +59,93 @@
   <div class="container">
     <div class="grid grid-2" style="align-items:start">
       <div>
-        <form id="mtp-form" class="mtp-form" novalidate>
-          <div class="field">
-            <label for="name">Your name</label>
-            <input id="name" name="name" type="text" autocomplete="name" required>
+        <form id="mtp-form" class="mtp-form" action="mailto:contrapreneurs@gmail.com" method="post" enctype="text/plain" novalidate>
+          <div class="wizard">
+            <div class="wizard-head">
+              <div class="wizard-progress" aria-hidden="true"><span class="wizard-progress-bar"></span></div>
+              <p class="wizard-step-label">Question 1 of 5</p>
+            </div>
+
+            <fieldset class="wizard-step is-active" data-step="1">
+              <legend class="sr-only">Question 1</legend>
+              <div class="field">
+                <label for="q1">1. What breaks your heart about the world that you can&rsquo;t stop thinking about?</label>
+                <p class="hint">Not &ldquo;what&rsquo;s a good business opportunity&rdquo; &mdash; what genuinely bothers you enough that you&rsquo;d work on it for free.</p>
+                <textarea id="q1" name="q1" rows="4"></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset class="wizard-step" data-step="2">
+              <legend class="sr-only">Question 2</legend>
+              <div class="field">
+                <label for="q2">2. If money were completely solved, what would you still do?</label>
+                <p class="hint">The thing you&rsquo;d do because <em>not</em> doing it would feel worse than doing it.</p>
+                <textarea id="q2" name="q2" rows="4"></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset class="wizard-step" data-step="3">
+              <legend class="sr-only">Question 3</legend>
+              <div class="field">
+                <label for="q3">3. What did you love doing before anyone paid you to?</label>
+                <p class="hint">Purpose usually hides in the thing you did before the world talked you out of it.</p>
+                <textarea id="q3" name="q3" rows="4"></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset class="wizard-step" data-step="4">
+              <legend class="sr-only">Question 4</legend>
+              <div class="field">
+                <label for="q4">4. Who would be worse off if you never did this work?</label>
+                <p class="hint">An MTP has a beneficiary bigger than you.</p>
+                <textarea id="q4" name="q4" rows="4"></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset class="wizard-step" data-step="5">
+              <legend class="sr-only">Question 5</legend>
+              <div class="field">
+                <label for="q5">5. Does thinking about this 10, 20, 50 years out excite you or exhaust you?</label>
+                <p class="hint">MTPs are decade-scale commitments. If the long horizon drains you, it&rsquo;s a project, not a purpose.</p>
+                <textarea id="q5" name="q5" rows="4"></textarea>
+              </div>
+            </fieldset>
+
+            <fieldset class="wizard-step" data-step="6">
+              <legend class="sr-only">Your details and purpose statement</legend>
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">Your email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="statement">Your Purpose Statement <span class="hint">A first draft based on your answers &mdash; rewrite it in your own words.</span></label>
+                <textarea id="statement" name="statement" rows="3"></textarea>
+              </div>
+              <div class="field">
+                <label for="helped">After the five questions, what would you like to change? <span class="hint">Optional. This is how we measure whether this actually helps.</span></label>
+                <textarea id="helped" name="helped" rows="2"></textarea>
+              </div>
+              <label class="check"><input type="checkbox" name="newsletter" checked> Add me to the launch list so I get the first essays.</label>
+              <div class="summary-card" data-summary hidden>
+                <h3>Your answers</h3>
+                <ol class="summary-list" data-summary-list></ol>
+                <button type="button" class="btn btn-secondary btn-small" data-copy>Copy summary</button>
+                <span class="small" data-copy-status role="status"></span>
+              </div>
+            </fieldset>
+
+            <div class="form-actions wizard-nav">
+              <button type="button" class="btn btn-secondary js-only" data-wizard-back>Back</button>
+              <button type="button" class="btn btn-primary js-only" data-wizard-next>Next</button>
+              <button class="btn btn-primary" type="submit" data-wizard-submit>Email my answers</button>
+              <span class="small" data-wizard-submit-note>This opens your email app. We don&rsquo;t store form data on this site.</span>
+            </div>
+            <p id="form-status" class="note" hidden></p>
           </div>
-          <div class="field">
-            <label for="email">Your email</label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="q1">1. What breaks your heart about the world that you can&rsquo;t stop thinking about?</label>
-            <textarea id="q1" name="q1" rows="3"></textarea>
-          </div>
-          <div class="field">
-            <label for="q2">2. If money were completely solved, what would you still do?</label>
-            <textarea id="q2" name="q2" rows="3"></textarea>
-          </div>
-          <div class="field">
-            <label for="q3">3. What did you love doing before anyone paid you to?</label>
-            <textarea id="q3" name="q3" rows="3"></textarea>
-          </div>
-          <div class="field">
-            <label for="q4">4. Who would be worse off if you never did this work?</label>
-            <textarea id="q4" name="q4" rows="3"></textarea>
-          </div>
-          <div class="field">
-            <label for="q5">5. Does thinking about this 10, 20, 50 years out excite you or exhaust you?</label>
-            <textarea id="q5" name="q5" rows="3"></textarea>
-          </div>
-          <div class="field">
-            <label for="helped">After the five questions, what would you like to change? <span class="hint">Optional. This is how we measure whether this actually helps.</span></label>
-            <textarea id="helped" name="helped" rows="2"></textarea>
-          </div>
-          <label class="check"><input type="checkbox" name="newsletter" checked> Add me to the launch list so I get the first essays.</label>
-          <div class="form-actions">
-            <button class="btn btn-primary" type="submit">Send my answers</button>
-            <span class="small">This opens your email app. We don&rsquo;t store form data on this site.</span>
-          </div>
-          <p id="form-status" class="note" hidden></p>
         </form>
       </div>
       <aside>
@@ -111,6 +160,10 @@
         <div class="card" style="margin-top:18px">
           <h3>Need the questions first?</h3>
           <p>The <a href="mtp.html">MTP framework</a> explains each question and why it matters.</p>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h3>Prefer paper?</h3>
+          <p><a href="assets/mtp-workbook.pdf">Download the free MTP Workbook (PDF)</a> &mdash; the five questions with room to write.</p>
         </div>
       </aside>
     </div>
@@ -143,7 +196,7 @@
           <li><a href="mtp.html">MTP Framework</a></li>
           <li><a href="content.html">Content Hub</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="start.html">Start Here</a></li>
+          <li><a href="start-here.html">Start Here</a></li>
         </ul>
       </div>
       <div>
