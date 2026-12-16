@@ -32,7 +32,7 @@ _Brand:_ "Build for Something Bigger Than You." · Mission-led social enterprise
 - `mtp-workbook.pdf` — free printable MTP Workbook (regenerate from `workbook.html` with browser print-to-PDF)
 
 Colours: charcoal `#1F2937`, off-white `#F9FAFB`, growth green `#16A34A`, muted text `#374151`/`#4B5563`.
-Font: Inter (Google Fonts). No analytics, no pixels, no trackers.
+Font: Inter, self-hosted as WOFF2 (`assets/fonts/inter-latin-var.woff2`, SIL OFL 1.1; licence in `assets/fonts/OFL.txt`). No external font request. No analytics, no pixels, no trackers.
 
 ## Deploy (Cloudflare Pages)
 
