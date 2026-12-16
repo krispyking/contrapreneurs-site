@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 160" width="680" height="160" role="img" aria-label="Contrapreneurs">
+  <title>Contrapreneurs</title>
+  <g transform="translate(80,80)">
+    <circle r="46" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M0,-38 L8,-8 L38,0 L8,8 L0,38 L-8,8 L-38,0 L-8,-8 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="150" y="98" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="52" fill="#FFFFFF">Contrapreneurs</text>
+</svg>

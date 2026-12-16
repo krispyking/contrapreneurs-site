@@ -1,2 +1,72 @@
-# contrapreneurs-site
-Contrapreneurs founder launch website
+# Contrapreneurs — website
+
+Static site for **contrapreneurs** — a free guide to discovering your Massive Transformative Purpose.
+_Brand:_ "Build for Something Bigger Than You." · Mission-led social enterprise, building toward B Corp certification.
+
+## Pages
+
+| File | URL | Purpose |
+|---|---|---|
+| `index.html` | `/` | Hero, three pillars, the MTP Test preview, CTA |
+| `mtp.html` | `/mtp` | The MTP framework + five questions |
+| `content.html` | `/content` | Content Hub (pillars; first essays publish at launch) |
+| `about.html` | `/about` | Why Contrapreneurs exists, founder, values, honest B Corp status |
+| `start.html` | `/start` | Intake + launch-list form (mailto draft, no backend) |
+| `404.html` | — | Not-found page |
+
+`_redirects` gives clean URLs on Cloudflare Pages (`/mtp` → `/mtp.html`, etc.). On any static host the `.html` URLs also work because all links are relative `*.html` links.
+
+## Assets
+
+`assets/` holds the production logo kit and site artwork:
+
+- `logo-primary.svg` — Concept 2, compass icon + wordmark (locked 2026-09-10)
+- `logo-icon.svg` / `favicon.svg` — Concept 3, C+ monogram (locked 2026-09-15)
+- `logo-reversed.svg`, `logo-1color-black.svg`, `logo-1color-white.svg`, `logo-horizontal.svg`
+- `favicon-16.png`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`, `og-image.png`
+- `styles.css`, `site.js` — shared styling and progressive enhancement (mobile nav, mailto form)
+
+Colours: charcoal `#1F2937`, off-white `#F9FAFB`, growth green `#16A34A`, muted text `#374151`/`#4B5563`.
+Font: Inter (Google Fonts). No analytics, no pixels, no trackers.
+
+## Deploy (Cloudflare Pages)
+
+The custom domain is parked by Chris (2026-12-07): **use a free `*.pages.dev` URL for now.**
+
+Option A — dashboard, direct upload (no Git auth needed):
+1. Cloudflare dashboard → Workers & Pages → Create → Pages → **Upload assets**.
+2. Upload the contents of this repo root (not the folder), deploy.
+3. Note the `https://<project>.pages.dev` URL, then update the Projects DB `Website URL` field.
+
+Option B — dashboard, Git integration:
+1. Create Pages project → Connect to Git → `krispyking/contrapreneurs-site`, branch `main`.
+2. Framework preset: None. Build command: none. Output directory: `/`.
+3. Every push to `main` redeploys.
+
+Option C — CLI (after `wrangler login` or setting `CLOUDFLARE_API_TOKEN`):
+```bash
+wrangler pages deploy . --project-name contrapreneurs-site
+```
+
+GitHub Pages also works from `main` (repo is public) at `https://krispyking.github.io/contrapreneurs-site/` if an interim URL is wanted — but Cloudflare Pages is the chosen host.
+
+## Content policy
+
+- **Nothing is published until Chris signs off the specific piece.** `content.html` intentionally shows pillars and a launch-list CTA, not draft essays.
+- **B Corp wording is deliberately future-tense** ("building toward B Corp certification — not yet certified; filing gated at 1,000 followers"). Do not restore "we are a B Corp" until filing/certification is real. Tracked in **CPC-12790**.
+- **O4 (sustainability/support model) is undecided.** The site deliberately contains no "support us"/donation/commission copy beyond the free launch list. Add support messaging only after Chris answers **CPC-12789**.
+- **Audience wording** ("anyone, at any age or stage") is the current canonical inclusion statement; primary-segment messaging is pending **CPC-12793**.
+
+## Known placeholders / next steps
+
+- Email capture uses a `mailto:` draft (no ESP chosen). Replace with a proper form action when the ESP is picked — see **CPC-12794**.
+- `og:image` is a relative path; set an absolute URL once the live domain is known.
+- Add analytics only if a privacy-respecting, no-tracker option is approved.
+- Launch date and go/no-go gates: **CPC-12795**.
+
+## Local preview
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
