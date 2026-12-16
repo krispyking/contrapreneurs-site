@@ -28,6 +28,7 @@ _Brand:_ "Build for Something Bigger Than You." · Mission-led social enterprise
 - `logo-icon.svg` / `favicon.svg` — Concept 3, C+ monogram (locked 2026-09-15)
 - `logo-reversed.svg`, `logo-1color-black.svg`, `logo-1color-white.svg`, `logo-horizontal.svg`
 - `favicon-16.png`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`, `og-image.png`
+- `og-mtp.png`, `og-start.png`, `og-support.png` — per-page 1200×630 social cards (home uses `og-image.png`)
 - `styles.css`, `site.js` — shared styling and progressive enhancement (mobile nav, wizard, mailto form)
 - `faq.html` — visible FAQ + FAQPage structured data; `llms.txt` — canonical brand paragraph and links for answer engines
 - `assets/fonts/` — self-hosted Inter (SIL OFL 1.1)
