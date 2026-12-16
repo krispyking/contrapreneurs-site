@@ -53,16 +53,16 @@ GitHub Pages also works from `main` (repo is public) at `https://krispyking.gith
 ## Content policy
 
 - **Nothing is published until Chris signs off the specific piece.** `content.html` intentionally shows pillars and a launch-list CTA, not draft essays.
-- **B Corp wording is deliberately future-tense** ("building toward B Corp certification — not yet certified; filing gated at 1,000 followers"). Do not restore "we are a B Corp" until filing/certification is real. Tracked in **CPC-12790**.
-- **O4 (sustainability/support model) is undecided.** The site deliberately contains no "support us"/donation/commission copy beyond the free launch list. Add support messaging only after Chris answers **CPC-12789**.
-- **Audience wording** ("anyone, at any age or stage") is the current canonical inclusion statement; primary-segment messaging is pending **CPC-12793**.
+- **B Corp wording is deliberately future-tense** ("building toward B Corp certification — not yet certified; filing gated at 1,000 followers"). Wording approved by Chris 2026-12-16 (**CPC-12790** done). Do not restore "we are a B Corp" until filing/certification is real.
+- **O4 decided 2026-12-16: voluntary support (Option A)** — free core + optional donations/Patreon, no paywall, no paid tiers, no ads. The support mechanism and `/support` page are tracked in **CPC-12821** and are not yet in this repo. Add support messaging only when the donation link exists and Chris signs off.
+- **Audience:** inclusion statement "anyone, at any age or stage"; primary launch audience approved 2026-12-16 = "purpose searchers before the venture" (25–45, pre-commitment) — **CPC-12793**. The current site copy is deliberately broad; tighten once launch content is approved.
 
 ## Known placeholders / next steps
 
 - Email capture uses a `mailto:` draft (no ESP chosen). Replace with a proper form action when the ESP is picked — see **CPC-12794**.
 - `og:image` is a relative path; set an absolute URL once the live domain is known.
 - Add analytics only if a privacy-respecting, no-tracker option is approved.
-- Launch date and go/no-go gates: **CPC-12795**.
+- Launch date **Tue 5 Jan 2027** and nine go/no-go gates confirmed 2026-12-16 (**CPC-12795**); any red gate moves launch to Tue 12 Jan 2027.
 
 ## Local preview
 
