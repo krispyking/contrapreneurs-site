@@ -1,4 +1,1 @@
-/mtp /mtp.html 200
-/content /content.html 200
-/about /about.html 200
-/start /start.html 200
+# Clean URLs (/mtp, /content, /about, /start) are served by Pages from the .html files; no rewrites needed.
