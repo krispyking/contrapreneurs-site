@@ -54,7 +54,7 @@ GitHub Pages also works from `main` (repo is public) at `https://krispyking.gith
 
 - **Nothing is published until Chris signs off the specific piece.** `content.html` intentionally shows pillars and a launch-list CTA, not draft essays.
 - **B Corp wording is deliberately future-tense** ("building toward B Corp certification — not yet certified; filing gated at 1,000 followers"). Wording approved by Chris 2026-12-16 (**CPC-12790** done). Do not restore "we are a B Corp" until filing/certification is real.
-- **O4 decided 2026-12-16: voluntary support (Option A)** — free core + optional donations/Patreon, no paywall, no paid tiers, no ads. The support mechanism and `/support` page are tracked in **CPC-12821** and are not yet in this repo. Add support messaging only when the donation link exists and Chris signs off.
+- **O4 decided 2026-12-16: voluntary support (Option A)** — free core + optional one-time donations via a Stripe Payment Link (primary) or PayPal Donate (fallback); no monthly fee, no paywall, no paid tiers, no ads, no Patreon tier structure. The support mechanism and `/support` page are tracked in **CPC-12821** and are not yet in this repo. Add support messaging only when the donation link exists and Chris signs off.
 - **Audience:** inclusion statement "anyone, at any age or stage"; primary launch audience approved 2026-12-16 = "purpose searchers before the venture" (25–45, pre-commitment) — **CPC-12793**. The current site copy is deliberately broad; tighten once launch content is approved.
 
 ## Known placeholders / next steps
