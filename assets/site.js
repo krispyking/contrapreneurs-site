@@ -31,6 +31,8 @@
         var v=fd.get('q'+i);
         if(v&&String(v).trim()){lines.push('Q'+i+': '+String(v).trim());lines.push('');}
       }
+      var helped=fd.get('helped');
+      if(helped&&String(helped).trim()){lines.push('What I would like to change: '+String(helped).trim());lines.push('');}
       if(fd.get('newsletter')){lines.push('Please add me to the launch list.');}
       var subject='My MTP discovery — '+(fd.get('name')||'Contrapreneurs');
       var href='mailto:contrapreneurs@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));

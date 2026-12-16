@@ -11,7 +11,8 @@ _Brand:_ "Build for Something Bigger Than You." · Mission-led social enterprise
 | `mtp.html` | `/mtp` | The MTP framework + five questions |
 | `content.html` | `/content` | Content Hub (pillars; first essays publish at launch) |
 | `about.html` | `/about` | Why Contrapreneurs exists, founder, values, honest B Corp status |
-| `start.html` | `/start` | Intake + launch-list form (mailto draft, no backend) |
+| `start.html` | `/start` | Intake + launch-list form + optional helped self-report (mailto draft, no backend) |
+| `support.html` | `/support` | Optional one-time support page (donation link pending; email fallback) |
 | `404.html` | — | Not-found page |
 
 `_redirects` intentionally contains no rewrite rules: Cloudflare Pages already serves `mtp.html` at `/mtp` automatically (pretty URLs), and explicit `.html` rewrites looped with that behaviour. All internal links use relative `*.html` paths, so the site also works on any other static host.
@@ -59,7 +60,8 @@ GitHub Pages also works from `main` (repo is public) at `https://krispyking.gith
 
 ## Known placeholders / next steps
 
-- Email capture uses a `mailto:` draft (no ESP chosen). Replace with a proper form action when the ESP is picked — see **CPC-12794**.
+- Email capture uses a `mailto:` draft (no ESP chosen). Replace with a proper form action when the ESP is picked — see **CPC-12794** / **CPC-12824**.
+- `/support` still uses an email fallback; replace the CTA with the Stripe Payment Link (primary) or PayPal Donate (fallback) once one exists — **CPC-12821**.
 - `og:image` is a relative path; set an absolute URL once the live domain is known.
 - Add analytics only if a privacy-respecting, no-tracker option is approved.
 - Launch date **Tue 5 Jan 2027** and nine go/no-go gates confirmed 2026-12-16 (**CPC-12795**); any red gate moves launch to Tue 12 Jan 2027.
@@ -70,3 +72,18 @@ GitHub Pages also works from `main` (repo is public) at `https://krispyking.gith
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
+
+
+## UTM conventions (draft, for launch measurement)
+
+Use consistent UTM tags so reach can be attributed without a tracker:
+
+- X: `?utm_source=x&utm_medium=social&utm_campaign=launch`
+- LinkedIn: `?utm_source=linkedin&utm_medium=social&utm_campaign=launch`
+- Substack: `?utm_source=substack&utm_medium=email&utm_campaign=launch`
+- Profile links: `?utm_source=<platform>&utm_medium=profile&utm_campaign=evergreen`
+
+Weekly reached/helped reporting template: Notion page `Contrapreneurs — Weekly Reach & Helped Report` (CPC-12824).
+
+## Privacy / measurement note
+The site has no trackers. Cloudflare Web Analytics (cookieless) is the only approved analytics; enable it on the Pages project (CPC-12824). Helped is self-reported (optional question on /start + 30-day follow-up).
