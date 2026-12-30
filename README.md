@@ -71,7 +71,7 @@ GitHub Pages also works from `main` (repo is public) at `https://krispyking.gith
 
 ## Known placeholders / next steps
 
-- Email capture uses a `mailto:` draft (no ESP chosen). Replace with a proper form action when the ESP is picked — see **CPC-12794** / **CPC-12824**.
+- Email capture: all “Join the launch list” links now point to the Substack subscribe page (`contrapreneurs.substack.com`, tracked with `utm_source=site&utm_medium=referral&utm_campaign=launch`). The /start wizard email is still a mailto draft for answers — **CPC-12824** continues.
 - `/support` still uses an email fallback; replace the CTA with the Stripe Payment Link (primary) or PayPal Donate (fallback) once one exists — **CPC-12821**.
 - SEO is set for the `pages.dev` origin: absolute Open Graph/Twitter image URLs, per-page canonical URLs, `sitemap.xml`, `robots.txt`, and JSON-LD Organization/WebSite on the home page. Update the origin if a custom domain is added.
 - Cloudflare Web Analytics (cookieless) is the approved analytics; enable it on the Pages project — **CPC-12824**.
@@ -97,4 +97,4 @@ Use consistent UTM tags so reach can be attributed without a tracker:
 Weekly reached/helped reporting template: Notion page `Contrapreneurs — Weekly Reach & Helped Report` (CPC-12824).
 
 ## Privacy / measurement note
-The site has no trackers. Cloudflare Web Analytics (cookieless) is the only approved analytics; enable it on the Pages project (CPC-12824). Helped is self-reported (optional question on /start + 30-day follow-up).
+The site has no advertising trackers or pixels. Cloudflare Web Analytics (cookieless) is the only approved analytics; it is not yet enabled on the Pages project (CPC-12824). Helped is self-reported (optional question on /start + 30-day follow-up). Substack is the newsletter capture path.

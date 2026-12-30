@@ -15,6 +15,7 @@ Contrapreneurs — Build for Something Bigger Than You. A free guide to discover
 - [Content Hub](https://contrapreneurs-site.pages.dev/content) — essays and practical threads.
 - [About](https://contrapreneurs-site.pages.dev/about) — why Contrapreneurs exists and how it is structured.
 - [FAQ](https://contrapreneurs-site.pages.dev/faq) — common questions, answered.
+- [Substack](https://contrapreneurs.substack.com) — subscribe for the first essays and launch updates.
 - [Support](https://contrapreneurs-site.pages.dev/support) — voluntary support. Core guides and the MTP Test remain free; support is never a paywall.
 
 ## Key facts

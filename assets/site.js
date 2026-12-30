@@ -35,7 +35,6 @@
       if(statement&&String(statement).trim()){lines.push('My Purpose Statement: '+String(statement).trim());lines.push('');}
       var helped=fd.get('helped');
       if(helped&&String(helped).trim()){lines.push('What I would like to change: '+String(helped).trim());lines.push('');}
-      if(fd.get('newsletter')){lines.push('Please add me to the launch list.');}
       var subject='My MTP discovery — '+(fd.get('name')||'Contrapreneurs');
       var href='mailto:contrapreneurs@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
       window.location.href=href;
@@ -128,7 +127,6 @@
         for(var i=1;i<=5;i++){var el=form.querySelector('[name="q'+i+'"]');data['q'+i]=el?el.value:'';}
         var st=form.querySelector('[name="statement"]');data.statement=st?st.value:'';
         var hp=form.querySelector('[name="helped"]');data.helped=hp?hp.value:'';
-        var nl=form.querySelector('[name="newsletter"]');data.newsletter=nl?nl.checked:true;
         window.localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
       }catch(e){}
     }
@@ -140,7 +138,6 @@
         for(var i=1;i<=5;i++){var el=form.querySelector('[name="q'+i+'"]');if(el&&typeof data['q'+i]==='string'){el.value=data['q'+i];}}
         if(statementInput&&typeof data.statement==='string'&&data.statement){statementInput.value=data.statement;statementInput.dataset.touched='1';}
         var hp=form.querySelector('[name="helped"]');if(hp&&typeof data.helped==='string'){hp.value=data.helped;}
-        var nl=form.querySelector('[name="newsletter"]');if(nl&&typeof data.newsletter==='boolean'){nl.checked=data.newsletter;}
       }catch(e){}
     }
     form.addEventListener('input',saveAnswers);
